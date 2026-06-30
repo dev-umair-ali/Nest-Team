@@ -1,4 +1,11 @@
 /* ===== Config ===== */
+const PRODUCT_IMAGES = {
+  'cow-milk': 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=900&q=80',
+  'buffalo-milk': 'https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=900&q=80',
+  yogurt: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80',
+  'desi-ghee': 'https://images.unsplash.com/photo-1589985272056-798cb0968af9?auto=format&fit=crop&w=900&q=80'
+};
+
 const PRODUCTS = [
   {
     id: 'cow-milk',
@@ -6,7 +13,7 @@ const PRODUCTS = [
     price: 220,
     unit: '/ litre',
     description: 'Rich, creamy cow milk from pasture-raised cattle. Delivered chilled within hours of milking.',
-    image: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=800&q=80',
+    image: PRODUCT_IMAGES['cow-milk'],
     badge: 'Bestseller'
   },
   {
@@ -15,7 +22,7 @@ const PRODUCTS = [
     price: 280,
     unit: '/ litre',
     description: 'Thick, nutritious buffalo milk with higher fat content. Perfect for tea, coffee, and desserts.',
-    image: 'https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=800&q=80',
+    image: PRODUCT_IMAGES['buffalo-milk'],
     badge: 'Premium'
   },
   {
@@ -24,7 +31,7 @@ const PRODUCTS = [
     price: 180,
     unit: '/ 500g',
     description: 'Creamy, probiotic-rich yogurt made from our farm-fresh milk. No artificial thickeners.',
-    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80',
+    image: PRODUCT_IMAGES.yogurt,
     badge: 'Natural'
   },
   {
@@ -33,7 +40,7 @@ const PRODUCTS = [
     price: 2500,
     unit: '/ kg',
     description: 'Traditional hand-churned desi ghee with rich aroma and golden color. Made from pure buffalo cream.',
-    image: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&q=80',
+    image: PRODUCT_IMAGES['desi-ghee'],
     badge: 'Artisan'
   }
 ];
@@ -64,15 +71,10 @@ const cartClose = $('#cartClose');
 const cartItems = $('#cartItems');
 const cartEmpty = $('#cartEmpty');
 const cartFooter = $('#cartFooter');
-const cartSubtotal = $('#cartSubtotal');
-const cartDelivery = $('#cartDelivery');
 const cartTotal = $('#cartTotal');
 const cartCheckout = $('#cartCheckout');
 const cartClear = $('#cartClear');
 const cartShopBtn = $('#cartShopBtn');
-const cartDeliveryBar = $('#cartDeliveryBar');
-const deliveryFill = $('#deliveryFill');
-const deliveryMsg = $('#deliveryMsg');
 const productsGrid = $('#productsGrid');
 const toast = $('#toast');
 const toastMsg = $('#toastMsg');
@@ -116,20 +118,19 @@ function renderProducts() {
   productsGrid.innerHTML = PRODUCTS.map((p) => `
     <article class="product-card reveal" data-id="${p.id}">
       <div class="product-card__visual">
-        <img src="${p.image}" alt="${p.name}" loading="lazy" />
-        <div class="product-card__overlay"></div>
+        <img src="${p.image}" alt="${p.name}" loading="lazy" width="900" height="675" />
         <span class="product-card__badge">${p.badge}</span>
-        <div class="product-card__body">
-          <h3>${p.name}</h3>
-          <p>${p.description}</p>
-          <div class="product-card__meta">
-            <div class="product-card__price">Rs. ${p.price.toLocaleString()}<small>${p.unit}</small></div>
-            <div class="product-card__actions">
-              <button type="button" class="btn btn--primary add-to-cart" data-id="${p.id}">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 5v14M5 12h14"/></svg>
-                Add to Cart
-              </button>
-            </div>
+      </div>
+      <div class="product-card__body">
+        <h3>${p.name}</h3>
+        <p>${p.description}</p>
+        <div class="product-card__meta">
+          <div class="product-card__price">Rs. ${p.price.toLocaleString()}<small>${p.unit}</small></div>
+          <div class="product-card__actions">
+            <button type="button" class="btn btn--primary add-to-cart" data-id="${p.id}">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 5v14M5 12h14"/></svg>
+              Add to Cart
+            </button>
           </div>
         </div>
       </div>
@@ -232,8 +233,6 @@ function clearCart() {
 function updateCartUI() {
   const count = getCartCount();
   const subtotal = getCartSubtotal();
-  const delivery = getDeliveryFee(subtotal);
-  const total = subtotal + delivery;
 
   cartCount.textContent = count;
   cartCount.classList.toggle('visible', count > 0);
@@ -245,32 +244,14 @@ function updateCartUI() {
   if (cart.length === 0) {
     if (cartEmpty) cartEmpty.style.display = 'block';
     if (cartFooter) cartFooter.hidden = true;
-    if (cartDeliveryBar) cartDeliveryBar.hidden = true;
     cartItems.querySelectorAll('.cart-item').forEach((el) => el.remove());
     return;
   }
 
   if (cartEmpty) cartEmpty.style.display = 'none';
   if (cartFooter) cartFooter.hidden = false;
-  if (cartDeliveryBar) cartDeliveryBar.hidden = false;
 
-  if (cartSubtotal) cartSubtotal.textContent = `Rs. ${subtotal.toLocaleString()}`;
-  if (cartDelivery) {
-    cartDelivery.textContent = delivery === 0 ? 'FREE' : `Rs. ${delivery}`;
-    cartDelivery.style.color = delivery === 0 ? 'var(--green)' : '';
-  }
-  if (cartTotal) cartTotal.textContent = `Rs. ${total.toLocaleString()}`;
-
-  const progress = Math.min((subtotal / FREE_DELIVERY_MIN) * 100, 100);
-  if (deliveryFill) deliveryFill.style.width = `${progress}%`;
-  if (deliveryMsg) {
-    if (subtotal >= FREE_DELIVERY_MIN) {
-      deliveryMsg.textContent = 'You qualify for FREE delivery!';
-    } else {
-      const remaining = FREE_DELIVERY_MIN - subtotal;
-      deliveryMsg.textContent = `Add Rs. ${remaining.toLocaleString()} more for free delivery`;
-    }
-  }
+  if (cartTotal) cartTotal.textContent = `Rs. ${subtotal.toLocaleString()}`;
 
   cartItems.querySelectorAll('.cart-item').forEach((el) => el.remove());
 
@@ -281,22 +262,27 @@ function updateCartUI() {
     const el = document.createElement('div');
     el.className = 'cart-item';
     el.innerHTML = `
-      <img class="cart-item__img" src="${product.image}" alt="${product.name}" />
+      <div class="cart-item__visual">
+        <img class="cart-item__img" src="${product.image}" alt="${product.name}" />
+      </div>
       <div class="cart-item__info">
-        <div class="cart-item__row">
+        <div class="cart-item__top">
           <h4>${product.name}</h4>
           <span class="price">Rs. ${(product.price * item.qty).toLocaleString()}</span>
         </div>
-        <span class="cart-item__unit">Rs. ${product.price.toLocaleString()}${product.unit} each</span>
-        <div class="cart-item__qty">
-          <button type="button" class="qty-minus" data-id="${item.id}" aria-label="Decrease">−</button>
-          <span>${item.qty}</span>
-          <button type="button" class="qty-plus" data-id="${item.id}" aria-label="Increase">+</button>
+        <span class="cart-item__unit">Rs. ${product.price.toLocaleString()}${product.unit}</span>
+        <div class="cart-item__actions">
+          <div class="cart-item__qty">
+            <button type="button" class="qty-minus" data-id="${item.id}" aria-label="Decrease">−</button>
+            <span>${item.qty}</span>
+            <button type="button" class="qty-plus" data-id="${item.id}" aria-label="Increase">+</button>
+          </div>
+          <button type="button" class="cart-item__remove" data-id="${item.id}" aria-label="Remove">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            Remove
+          </button>
         </div>
       </div>
-      <button type="button" class="cart-item__remove" data-id="${item.id}" aria-label="Remove">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      </button>
     `;
     cartItems.appendChild(el);
   });
