@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pure Nest — Farm Fresh Dairy Delivered to Your Doorstep</title>
+  <meta name="description" content="Pure Nest delivers fresh cow milk, buffalo milk, yogurt, and desi ghee directly from our farm to your home in Islamabad & Rawalpindi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        Free delivery on orders above Rs. 1,000
+      </div>
+      <div class="topbar__divider"></div>
+      <div class="topbar__item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Daily delivery 6 AM — 9 AM
+      </div>
+      <div class="topbar__divider"></div>
+      <div class="topbar__item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        +92 300 1234567
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header scrolled" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <div class="logo__mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8 2 5 6 5 10c0 5 3 9 7 12 4-3 7-7 7-12 0-4-3-8-7-8z"/><circle cx="12" cy="10" r="2" fill="currentColor"/></svg>
+        </div>
+        <div class="logo__text">
+          <span class="logo__name">Pure Nest</span>
+          <span class="logo__tagline">Farm Fresh Dairy</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link active">Home</a>
+        <a href="#products" class="nav__link">Products</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#delivery" class="nav__link">Delivery</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <a href="https://wa.me/923001234567" class="btn btn--whatsapp btn--sm" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order Now
+        </a>
+        <a href="tel:+923001234567" class="btn btn--outline-dark btn--sm">Call Us</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cart -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Shopping cart">
+    <div class="cart-sidebar__header">
+      <div class="cart-sidebar__title">
+        <h2>Your Cart</h2>
+        <p id="cartItemLabel">0 items</p>
+      </div>
+      <button class="cart-sidebar__close" id="cartClose" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="cart-sidebar__delivery" id="cartDeliveryBar" hidden>
+      <div class="cart-delivery-bar">
+        <div class="cart-delivery-bar__fill" id="deliveryFill"></div>
+      </div>
+      <p id="deliveryMsg">Add Rs. 1,000 for free delivery</p>
+    </div>
+
+    <div class="cart-sidebar__items" id="cartItems">
+      <div class="added-popup" id="addedPopup" hidden>
+        <div class="added-popup__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <img class="added-popup__img" id="addedPopupImg" src="" alt="" />
+        <div class="added-popup__text">
+          <strong>Added to cart!</strong>
+          <span id="addedPopupName">Product name</span>
+        </div>
+      </div>
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        </div>
+        <p>Your cart is empty</p>
+        <span>Add farm-fresh dairy to get started</span>
+        <a href="#products" class="btn btn--green" id="cartShopBtn">Browse Products</a>
+      </div>
+    </div>
+
+    <div class="cart-sidebar__footer" id="cartFooter" hidden>
+      <div class="cart-summary">
+        <div class="cart-summary__row"><span>Subtotal</span><strong id="cartSubtotal">Rs. 0</strong></div>
+        <div class="cart-summary__row"><span>Delivery</span><strong id="cartDelivery">Rs. 150</strong></div>
+        <div class="cart-summary__row cart-summary__row--total"><span>Total</span><strong id="cartTotal">Rs. 0</strong></div>
+      </div>
+      <button type="button" class="btn btn--green btn--full btn--checkout" id="cartCheckout">
+        Checkout
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <button class="btn btn--ghost btn--full" id="cartClear">Clear Cart</button>
+    </div>
+  </aside>
+
+  <!-- Checkout -->
+  <div class="checkout-overlay" id="checkoutOverlay"></div>
+  <div class="checkout-modal" id="checkoutModal" role="dialog" aria-labelledby="checkoutTitle" aria-modal="true">
+    <div class="checkout-modal__header">
+      <button type="button" class="checkout-back" id="checkoutBack" aria-label="Go back">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span id="checkoutBackLabel">Back to Cart</span>
+      </button>
+      <h2 id="checkoutTitle">Checkout</h2>
+      <button type="button" class="checkout-close" id="checkoutClose" aria-label="Close checkout">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="checkout-modal__body">
+      <div class="checkout-steps" id="checkoutSteps">
+        <div class="checkout-step checkout-step--active" data-step="1"><span>1</span> Delivery</div>
+        <div class="checkout-step" data-step="2"><span>2</span> Payment</div>
+        <div class="checkout-step" data-step="3"><span>3</span> Confirm</div>
+      </div>
+
+      <!-- Step 1: Delivery -->
+      <div class="checkout-panel checkout-panel--active" id="checkoutStep1">
+        <div class="checkout-grid">
+          <div class="checkout-form">
+            <h3>Delivery Information</h3>
+            <form id="checkoutForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="custName">Full Name</label>
+                  <input type="text" id="custName" name="name" placeholder="Your full name" required />
+                </div>
+                <div class="form-group">
+                  <label for="custPhone">Phone Number</label>
+                  <input type="tel" id="custPhone" name="phone" placeholder="03XX XXXXXXX" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="custAddress">Delivery Address</label>
+                <textarea id="custAddress" name="address" rows="2" placeholder="House no, street, sector, city" required></textarea>
+              </div>
+              <div class="form-group">
+                <label for="custNotes">Order Notes <span>(optional)</span></label>
+                <input type="text" id="custNotes" name="notes" placeholder="e.g. Ring the bell, daily subscription" />
+              </div>
+            </form>
+          </div>
+          <div class="checkout-order">
+            <h3>Order Summary</h3>
+            <div class="checkout-order__items" id="checkoutItems"></div>
+            <div class="checkout-order__totals">
+              <div class="checkout-order__row"><span>Subtotal</span><span id="checkoutSubtotal">Rs. 0</span></div>
+              <div class="checkout-order__row"><span>Delivery</span><span id="checkoutDelivery">Rs. 0</span></div>
+              <div class="checkout-order__row checkout-order__row--total"><span>Total</span><strong id="checkoutTotal">Rs. 0</strong></div>
+            </div>
+            <button type="button" class="btn btn--green btn--full" id="toPaymentBtn">
+              Continue to Payment
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Payment -->
+      <div class="checkout-panel" id="checkoutStep2">
+        <div class="payment-page">
+          <div class="payment-page__header">
+            <h3>Select Payment Method</h3>
+            <p>Choose how you'd like to pay for your fresh dairy order</p>
+          </div>
+          <div class="payment-methods payment-methods--large" id="paymentMethods">
+            <label class="payment-card payment-card--active">
+              <input type="radio" name="payment" value="cod" checked />
+              <div class="payment-card__icon payment-card__icon--cod">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              </div>
+              <div class="payment-card__info">
+                <strong>Cash on Delivery</strong>
+                <span>Pay when your order arrives at your doorstep</span>
+              </div>
+              <span class="payment-card__check"></span>
+            </label>
+            <label class="payment-card">
+              <input type="radio" name="payment" value="jazzcash" />
+              <div class="payment-card__icon payment-card__icon--jazz">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+              </div>
+              <div class="payment-card__info">
+                <strong>JazzCash / EasyPaisa</strong>
+                <span>Transfer via mobile wallet before delivery</span>
+              </div>
+              <span class="payment-card__check"></span>
+            </label>
+            <label class="payment-card">
+              <input type="radio" name="payment" value="bank" />
+              <div class="payment-card__icon payment-card__icon--bank">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3"/></svg>
+              </div>
+              <div class="payment-card__info">
+                <strong>Bank Transfer</strong>
+                <span>Direct transfer to our bank account</span>
+              </div>
+              <span class="payment-card__check"></span>
+            </label>
+          </div>
+          <div class="payment-details payment-details--large" id="paymentDetails"></div>
+          <div class="payment-page__footer">
+            <div class="payment-page__total">
+              <span>Order Total</span>
+              <strong id="paymentStepTotal">Rs. 0</strong>
+            </div>
+            <button type="button" class="btn btn--green btn--full" id="toConfirmBtn">
+              Review Order
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3: Confirm -->
+      <div class="checkout-panel" id="checkoutStep3">
+        <div class="confirm-page">
+          <div class="confirm-page__header">
+            <h3>Review Your Order</h3>
+            <p>Please confirm your details before placing the order</p>
+          </div>
+          <div class="confirm-grid">
+            <div class="confirm-block">
+              <h4>Delivery Details</h4>
+              <div class="confirm-block__content" id="confirmDelivery"></div>
+            </div>
+            <div class="confirm-block">
+              <h4>Payment Method</h4>
+              <div class="confirm-block__content" id="confirmPayment"></div>
+            </div>
+            <div class="confirm-block confirm-block--full">
+              <h4>Order Items</h4>
+              <div class="confirm-block__content" id="confirmItems"></div>
+            </div>
+          </div>
+          <div class="confirm-total">
+            <span>Total Payable</span>
+            <strong id="confirmTotal">Rs. 0</strong>
+          </div>
+          <button type="button" class="btn btn--green btn--full btn--place-order" id="placeOrderBtn">
+            Place Order
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </button>
+          <p class="checkout-secure">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Secure checkout · Farm-fresh guarantee
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Success -->
+  <div class="success-overlay" id="successOverlay"></div>
+  <div class="success-modal" id="successModal">
+    <div class="success-modal__icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    </div>
+    <h2>Order Placed!</h2>
+    <p id="successMsg">Thank you! We'll confirm your order shortly.</p>
+    <p class="success-modal__id">Order ID: <strong id="orderId">PN-0000</strong></p>
+    <button class="btn btn--green btn--full" id="successDone">Continue Shopping</button>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero__grid">
+        <div class="hero__content reveal">
+          <div class="hero__eyebrow"><span></span> Est. 2018 · Chak Shahzad, Punjab</div>
+          <h1 class="hero__title">Farm Fresh Dairy,<br><em>Delivered Daily</em></h1>
+          <p class="hero__desc">Pure, natural dairy from our family farm — milked at dawn, tested for quality, and delivered to your doorstep before breakfast. <strong>No preservatives. No compromises.</strong></p>
+          <div class="hero__actions">
+            <a href="https://wa.me/923001234567" class="btn btn--green btn--lg" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Order on WhatsApp
+            </a>
+            <a href="#products" class="btn btn--outline-dark btn--lg">View Collection</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat"><strong>850+</strong><span>Happy Families</span></div>
+            <div class="hero__stat"><strong>4 Hrs</strong><span>Farm to Door</span></div>
+            <div class="hero__stat"><strong>100%</strong><span>Natural</span></div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal reveal--delay">
+          <div class="hero__main-img">
+            <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=900&q=85" alt="Farmer holding fresh milk at dawn" />
+          </div>
+          <div class="hero__img-accent hero__img-accent--1">
+            <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=400&q=85" alt="Cattle grazing on green pasture" />
+          </div>
+          <div class="hero__img-accent hero__img-accent--2">
+            <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=85" alt="Fresh milk bottles" />
+          </div>
+          <div class="hero__glass-card">
+            <div class="hero__glass-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <div>
+              <strong>Quality Certified</strong>
+              <span>Lab-tested every batch</span>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item"><span class="marquee__dot"></span> 100% Farm Fresh</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> No Preservatives</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> Daily Morning Delivery</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> Premium Quality</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> Islamabad & Rawalpindi</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> Hand-Churned Desi Ghee</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> 100% Farm Fresh</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> No Preservatives</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> Daily Morning Delivery</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> Premium Quality</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> Islamabad & Rawalpindi</span>
+        <span class="marquee__item"><span class="marquee__dot"></span> Hand-Churned Desi Ghee</span>
+      </div>
+    </div>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="container">
+        <div class="trust-strip__grid">
+          <div class="trust-strip__item reveal">
+            <div class="trust-strip__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div><strong>100% Farm Fresh</strong><span>Milked daily at dawn, delivered within hours</span></div>
+          </div>
+          <div class="trust-strip__item reveal reveal--delay">
+            <div class="trust-strip__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+            </div>
+            <div><strong>Zero Preservatives</strong><span>Pure, natural dairy with nothing added</span></div>
+          </div>
+          <div class="trust-strip__item reveal reveal--delay-2">
+            <div class="trust-strip__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <div><strong>Daily Delivery</strong><span>Reliable 6–9 AM doorstep service</span></div>
+          </div>
+          <div class="trust-strip__item reveal reveal--delay-3">
+            <div class="trust-strip__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div><strong>Premium Quality</strong><span>Lab-tested for purity and freshness</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose -->
+    <section class="section features" id="about">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-label">Why Pure Nest</span>
+          <h2>The Pure Nest Difference</h2>
+          <p>From pasture to your table — every step is designed to preserve the purity your family deserves.</p>
+        </div>
+        <div class="features__grid">
+          <div class="feature-card reveal">
+            <div class="feature-card__num">01</div>
+            <h3>Farm Fresh</h3>
+            <p>Milk collected every morning from our own herd, delivered within hours of milking.</p>
+          </div>
+          <div class="feature-card reveal reveal--delay">
+            <div class="feature-card__num">02</div>
+            <h3>Healthy Cattle</h3>
+            <p>Pasture-raised cows and buffaloes with expert veterinary care and organic feed.</p>
+          </div>
+          <div class="feature-card reveal reveal--delay-2">
+            <div class="feature-card__num">03</div>
+            <h3>Daily Delivery</h3>
+            <p>Reliable doorstep delivery every morning across Islamabad and Rawalpindi.</p>
+          </div>
+          <div class="feature-card reveal reveal--delay-3">
+            <div class="feature-card__num">04</div>
+            <h3>100% Natural</h3>
+            <p>No preservatives, hormones, or artificial additives — ever.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-label">Our Collection</span>
+          <h2>Farm-Fresh Products</h2>
+          <p>Handcrafted dairy essentials, sourced from our farm and delivered with care.</p>
+        </div>
+        <div class="products__grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section process">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-label">Our Process</span>
+          <h2>From Farm to Your Home</h2>
+          <p>Four meticulous steps that guarantee freshness, quality, and trust in every delivery.</p>
+        </div>
+        <div class="process__grid">
+          <div class="process__step reveal">
+            <div class="process__step-img"><img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=400&q=85" alt="Healthy cattle" /></div>
+            <div class="process__num">STEP 01</div>
+            <h3>Healthy Cattle</h3>
+            <p>Well-fed, pasture-raised cattle on our family farm in Punjab.</p>
+          </div>
+          <div class="process__step reveal reveal--delay">
+            <div class="process__step-img"><img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=400&q=85" alt="Fresh milking" /></div>
+            <div class="process__num">STEP 02</div>
+            <h3>Fresh Milking</h3>
+            <p>Hand-milked at dawn in hygienic, temperature-controlled facilities.</p>
+          </div>
+          <div class="process__step reveal reveal--delay-2">
+            <div class="process__step-img"><img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=400&q=85" alt="Quality testing" /></div>
+            <div class="process__num">STEP 03</div>
+            <h3>Quality Testing</h3>
+            <p>Every batch tested for purity, fat content, and freshness standards.</p>
+          </div>
+          <div class="process__step reveal reveal--delay-3">
+            <div class="process__step-img"><img src="https://images.unsplash.com/photo-1607083206869-4c7672f72d8d?w=400&q=85" alt="Home delivery" /></div>
+            <div class="process__num">STEP 04</div>
+            <h3>Home Delivery</h3>
+            <p>Insulated delivery to your doorstep, fresh every single morning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-label">Testimonials</span>
+          <h2>Trusted by Families</h2>
+          <p>Real stories from customers who made the switch to farm-fresh dairy.</p>
+        </div>
+        <div class="testimonials__layout">
+          <div class="testimonial-featured reveal">
+            <p class="testimonial-featured__quote">The milk tastes exactly like what my grandmother used to get from the village. My children love it, and I finally feel confident about what goes into their breakfast every morning.</p>
+            <div class="testimonial-featured__author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&q=85" alt="Ayesha Khan" />
+              <div><strong>Ayesha Khan</strong><span>F-7, Islamabad · Customer since 2022</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal--delay">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>We've been ordering Pure Nest ghee for six months. The aroma and taste are unmatched. Delivery is always on time, every morning without fail.</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=85" alt="Ahmed Raza" />
+              <div><strong>Ahmed Raza</strong><span>Bahria Town, Rawalpindi</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal--delay-2">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>Switching to Pure Nest was the best decision for our family. Fresh buffalo milk delivered daily — no more store-bought worries about quality.</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&q=85" alt="Fatima Siddiqui" />
+              <div><strong>Fatima Siddiqui</strong><span>DHA Phase 2, Islamabad</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivery -->
+    <section class="section delivery" id="delivery">
+      <div class="container">
+        <div class="delivery__inner">
+          <div class="delivery__content reveal">
+            <span class="section-label">Delivery Areas</span>
+            <h2>Serving the Twin Cities</h2>
+            <p>Pure Nest delivers across Islamabad, Rawalpindi, and surrounding areas with reliable daily morning service.</p>
+            <ul class="delivery__areas">
+              <li><span class="delivery__num">01</span> Islamabad — F-6 to F-11, G-Series, I-8 to I-10</li>
+              <li><span class="delivery__num">02</span> Rawalpindi — Bahria Town, DHA, Saddar, Satellite Town</li>
+              <li><span class="delivery__num">03</span> Nearby — Chak Shahzad, Bani Gala, Taxila</li>
+            </ul>
+            <div class="delivery__cards">
+              <div class="delivery__card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <strong>Morning Delivery</strong>
+                <span>6:00 AM — 9:00 AM daily</span>
+              </div>
+              <div class="delivery__card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                <strong>Free Delivery</strong>
+                <span>Orders above Rs. 1,000</span>
+              </div>
+            </div>
+          </div>
+          <div class="map-panel reveal reveal--delay">
+            <div class="map-panel__head">
+              <span>Delivery Coverage</span>
+              <div class="map-panel__live"><span class="map-pulse"></span> Active</div>
+            </div>
+            <div class="map-panel__body">
+              <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80" alt="Islamabad Rawalpindi map area" />
+              <div class="map-panel__pins">
+                <div class="map-pin map-pin--isb"><span class="map-pin__dot"></span><span>Islamabad</span></div>
+                <div class="map-pin map-pin--rwp"><span class="map-pin__dot"></span><span>Rawalpindi</span></div>
+                <div class="map-pin map-pin--bahria"><span class="map-pin__dot map-pin__dot--gold"></span><span>Bahria</span></div>
+                <div class="map-pin map-pin--dha"><span class="map-pin__dot map-pin__dot--gold"></span><span>DHA</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container container--narrow">
+        <div class="section-header section-header--center reveal">
+          <span class="section-label">FAQ</span>
+          <h2>Common Questions</h2>
+          <p>Everything you need to know about Pure Nest products and delivery.</p>
+        </div>
+        <div class="accordion reveal" id="faqAccordion">
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              How fresh is the milk when it arrives?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__content"><p>Our milk is collected at dawn and delivered to your doorstep within 3–4 hours of milking. It arrives chilled and farm-fresh every morning.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              What areas do you deliver to?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__content"><p>We deliver across Islamabad, Rawalpindi, Bahria Town, DHA, and select nearby areas. Contact us on WhatsApp to confirm delivery in your area.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Do you use preservatives or hormones?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__content"><p>Absolutely not. Pure Nest products are 100% natural with no preservatives, hormones, or artificial additives.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              How do I place an order?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__content"><p>Add products to your cart and click Checkout. Choose your payment method — Cash on Delivery, JazzCash, or Bank Transfer — and we'll confirm your order by phone.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              What is the minimum order amount?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__content"><p>There is no minimum order. Orders above Rs. 1,000 qualify for free delivery. Daily subscriptions available at discounted rates.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-panel__bg">
+            <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=1400&q=85" alt="Green farm landscape" />
+          </div>
+          <div class="cta-panel__overlay"></div>
+          <div class="cta-panel__content">
+            <h2>Ready for Fresh Dairy Every Day?</h2>
+            <p>Join 850+ families across Islamabad and Rawalpindi who trust Pure Nest for their daily dairy needs.</p>
+            <a href="https://wa.me/923001234567" class="btn btn--white btn--lg" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="logo logo--footer">
+            <div class="logo__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8 2 5 6 5 10c0 5 3 9 7 12 4-3 7-7 7-12 0-4-3-8-7-8z"/><circle cx="12" cy="10" r="2" fill="currentColor"/></svg>
+            </div>
+            <div class="logo__text">
+              <span class="logo__name">Pure Nest</span>
+              <span class="logo__tagline">Farm Fresh Dairy</span>
+            </div>
+          </a>
+          <p>Premium farm-fresh dairy delivered with care from our family farm in Punjab to homes across the twin cities.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://wa.me/923001234567" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#delivery">Delivery Areas</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer__contact">
+          <h4>Contact</h4>
+          <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> +92 300 1234567</p>
+          <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> hello@purenest.pk</p>
+          <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Chak Shahzad, Islamabad</p>
+        </div>
+        <div class="footer__hours">
+          <h4>Business Hours</h4>
+          <p>Monday — Saturday</p>
+          <p><strong>6:00 AM — 6:00 PM</strong></p>
+          <p>Sunday: Delivery only</p>
+          <p class="footer__note">WhatsApp orders accepted 24/7</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Pure Nest. All rights reserved.</p>
+        <div class="footer__cert">
+          <span>Halal Certified</span>
+          <span>Lab Tested</span>
+          <span>Farm Direct</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    <span id="toastMsg">Added to cart</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
