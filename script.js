@@ -1,9 +1,9 @@
 /* ===== Config ===== */
 const PRODUCT_IMAGES = {
   'cow-milk': 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=900&q=80',
-  'buffalo-milk': 'https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=900&q=80',
+  'buffalo-milk': 'https://images.pexels.com/photos/1435706/pexels-photo-1435706.jpeg',
   yogurt: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80',
-  'desi-ghee': 'https://images.unsplash.com/photo-1589985272056-798cb0968af9?auto=format&fit=crop&w=900&q=80'
+  'desi-ghee': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5if_6FBIo848hSdF3YPSqmSS-pS4UWTmGMg&s'
 };
 
 const PRODUCTS = [
